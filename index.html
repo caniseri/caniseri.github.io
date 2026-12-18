@@ -248,6 +248,15 @@
   .book-spread>p{font-size:.86rem;line-height:1.65;color:var(--soft)}
   .book-meta{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:10px;margin-top:7px;padding-top:15px;border-top:1px solid var(--rule);font:.7rem/1.5 var(--mono)}
   .book-meta .text-link{gap:8px;font-family:var(--sans)}
+  .field-notes{display:grid;grid-template-columns:1fr 1fr;margin-top:clamp(20px,2.5vw,36px);border:1px solid var(--ink);background:var(--paper)}
+  .notes-copy{align-self:center;padding:clamp(24px,3vw,44px)}
+  .notes-copy .section-kicker{margin-bottom:18px;text-wrap:balance}
+  .notes-copy h3{font-size:clamp(2.4rem,4vw,3.6rem);text-wrap:balance}
+  .notes-lead{margin:20px 0 12px;font-size:clamp(1rem,1.4vw,1.2rem);line-height:1.45;letter-spacing:-.025em;font-weight:500;text-wrap:pretty}
+  .notes-description{font-size:.9rem;line-height:1.65;color:var(--soft);max-width:54ch;text-wrap:pretty}
+  .notes-visit{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:14px 18px;border-top:1px solid var(--rule);margin-top:24px;padding-top:20px}
+  .notes-visit p{font-size:.76rem;line-height:1.55;color:var(--soft);text-wrap:balance}
+  .notes-plate{width:100%;height:100%;object-fit:cover;object-position:left center;border-left:1px solid var(--ink)}
   .ideas-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px;margin-top:39px;align-items:start}
   .pullquote{font-size:clamp(1.5rem,2.5vw,2.2rem);font-weight:600;line-height:1.25;letter-spacing:-.05em;max-width:25ch}
   .pullquote cite{font-family:var(--mono);font-size:.6875rem;font-weight:400;letter-spacing:0;font-style:normal;display:block;margin-top:20px}
@@ -320,6 +329,9 @@
     .chapter-head{gap:35px;grid-template-columns:1fr 1fr}
     .chapter-head h2{font-size:clamp(2.7rem,5.6vw,3.6rem)}
     .chapter-head>p{font-size:.84rem}
+    .field-notes{grid-template-columns:1.2fr 1fr}
+    .notes-copy h3{font-size:clamp(2rem,4.6vw,2.45rem)}
+    .notes-visit br{display:none}
     .evidence-row,.terrain-card,.scope-card{padding:20px}
     .working-method{grid-template-columns:repeat(3,1fr);gap:20px}
     .working-method>p{grid-column:1/-1}
@@ -379,6 +391,12 @@
     .method-step{border-left:0;padding-left:0}
     .credential-row{grid-template-columns:1fr;gap:7px}
     .publication-bar{padding:14px 15px;font-size:.6875rem;gap:16px}
+    .field-notes{grid-template-columns:1fr}
+    .notes-plate{grid-row:1;height:auto;border-left:0;border-bottom:1px solid var(--ink)}
+    .notes-copy{padding:24px 20px}
+    .notes-copy h3{font-size:clamp(2rem,8.6vw,2.8rem)}
+    .notes-lead{margin-top:15px}
+    .notes-visit{margin-top:18px;padding-top:16px}
     .ideas-grid{grid-template-columns:1fr;gap:30px}
     .framework{padding-left:0;border-left:0;border-top:1px solid #A76D89;padding-top:25px}
     .pullquote{font-size:1.7rem;max-width:30ch}
@@ -609,6 +627,19 @@
           </div>
         </article>
       </div>
+      <section class="field-notes" id="field-notes" aria-labelledby="notes-title">
+        <div class="notes-copy">
+          <p class="section-kicker micro">Field Notes&nbsp;/ The&nbsp;Orchard&nbsp;Hypothesis</p>
+          <h3 id="notes-title">Who planted us?</h3>
+          <p class="notes-lead">Imagine seeding a billion worlds with life and waiting for a reply. The first voice you hear from Earth belongs to a machine.</p>
+          <p class="notes-description">My illustrated companion to the trilogy brings together essays, diagrams, records from all three stories, and an index of small things.</p>
+          <div class="notes-visit">
+            <p id="notes-warning">Contains spoilers. <br>Best read after <em>The Witness</em>.</p>
+            <a class="button" href="https://whoplanted.us/#field-notes" target="_blank" rel="noopener" aria-label="Explore whoplanted.us for Field Notes, opens in a new tab" aria-describedby="notes-warning">Explore whoplanted.us <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+        <img class="notes-plate" src="field-notes-seed.webp" alt="Golden seeds drift above a planet beside a sketch of a seed’s intricate structure." width="1100" height="733" loading="lazy" decoding="async" />
+      </section>
       <div class="ideas-grid">
         <blockquote class="pullquote">“Performance degrades authenticity. Repair improves compatibility.”<cite>The Receiver</cite></blockquote>
         <div class="framework" id="ideas">
